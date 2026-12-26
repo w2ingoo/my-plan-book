@@ -1,0 +1,6 @@
+# Only publish the standalone app and public documentation.
+/*
+!/.gitignore
+!/index.html
+!/README.md
+!/LICENSE
